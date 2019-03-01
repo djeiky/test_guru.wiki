@@ -1,1 +1,1 @@
-![db_diagram](https://github.com/djeiky/test_guru/blob/master/Untitled%20Diagram.png)
+![db_diagram](https://github.com/djeiky/test_guru/blob/master/test_guru.png)
